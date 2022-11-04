@@ -23,3 +23,5 @@ Running Queries against Multiple Servers (note the "ServerName" column... that t
 
 Use Text mode to view stored procedures
 ![Run Query](http://www.patf.net/images/sprocs.png)
+
+Note: Ownership of this repo was transferred to [jamisonr](https://github.com/jamisonr/DBMulicast) in 2012.
